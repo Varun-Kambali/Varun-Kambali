@@ -56,7 +56,7 @@ I follow a meal plan I wrote myself. Writing the rules was quick; finding recipe
 
 ### [Household docs vault](https://github.com/Varun-Kambali/household-docs-vault) · in progress
 
-Next on my list. Bills, warranties and insurance policies end up scattered, renewals get missed, and people won't upload these papers to a cloud LLM. I'm planning a vault that pulls out the key fields, reminds you before things expire and answers questions with citations, running locally on a small open-weight model I'll fine-tune with LoRA.
+Bills, warranties and insurance policies end up scattered, renewals get missed, and people won't upload these papers to a cloud LLM. I'm building a vault that runs on my Mac: it files them from one inbox, pulls out the key fields, reminds me before things expire and answers questions with citations.
 
 Latest eval: Type accuracy · 100.0%.
 
