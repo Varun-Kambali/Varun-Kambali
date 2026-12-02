@@ -54,10 +54,16 @@ I follow a meal plan I wrote myself. Writing the rules was quick; finding recipe
 
 [Live demo](https://varun-kambali.github.io/meal-planner-agents/) · [Why I built it](https://github.com/Varun-Kambali/meal-planner-agents/blob/main/docs/case-study.md) · [Eval results](https://github.com/Varun-Kambali/meal-planner-agents/blob/main/evals/results/summary.md)
 
-Up next: **Household docs vault**, private document AI that runs locally: field extraction, expiry reminders and cited answers, on a LoRA-fine-tuned open-weight model.
+### [Household docs vault](https://github.com/Varun-Kambali/household-docs-vault) · in progress
+
+Next on my list. Bills, warranties and insurance policies end up scattered, renewals get missed, and people won't upload these papers to a cloud LLM. I'm planning a vault that pulls out the key fields, reminds you before things expire and answers questions with citations, running locally on a small open-weight model I'll fine-tune with LoRA.
+
+Latest eval: Type accuracy · 100.0%.
+
+[Why I built it](https://github.com/Varun-Kambali/household-docs-vault/blob/main/docs/case-study.md) · [Eval results](https://github.com/Varun-Kambali/household-docs-vault/blob/main/evals/results/summary.md)
 <!-- sync:projects:end -->
 
-<sub>Updated <!-- sync:stamp:start -->10 Nov 2026<!-- sync:stamp:end --></sub>
+<sub>Updated <!-- sync:stamp:start -->2 Dec 2026<!-- sync:stamp:end --></sub>
 
 ## Arsenal
 
