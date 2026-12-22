@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Varun Kambali, AI Engineer in Bengaluru: production RAG, AI agents and LLM evaluation" src="assets/header-light.svg" width="100%">
+  <img alt="Varun Kambali, AI Engineer in Bengaluru" src="assets/header-light.svg" width="100%">
 </picture>
 
 <p align="center">
