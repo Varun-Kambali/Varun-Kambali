@@ -38,7 +38,7 @@ I'm a Senior AI Engineer at Searce in Bengaluru. For 3+ years I've built LLM sys
 I build these in my own time, and each one ships with its own evals.
 
 <!-- sync:projects:start -->
-### [Nutrition MCP server](https://github.com/Varun-Kambali/nutrition-mcp) · shipped
+### [Nutrition MCP server](https://github.com/Varun-Kambali/nutrition-mcp) · shipped v1.0.0
 
 When I asked AI assistants how much protein is in 2 rotis and a katori of rajma, I got a confident number with no source and no portion. So I built an open-source MCP server that any agent can call for sourced nutrition on 41 Indian dishes and 66 ingredients, in grams or household measures. Dish values are computed in code from USDA and CoFID ingredient data and recipes I wrote, so the model never does the arithmetic.
 
@@ -46,7 +46,7 @@ From memory, Gemini was off by 16.0% on calories. With the server's tools it use
 
 [Why I built it](https://github.com/Varun-Kambali/nutrition-mcp/blob/main/docs/case-study.md) · [Eval results](https://github.com/Varun-Kambali/nutrition-mcp/blob/main/evals/results/summary.md)
 
-### [Meal-planner multi-agent](https://github.com/Varun-Kambali/meal-planner-agents) · shipped
+### [Meal-planner multi-agent](https://github.com/Varun-Kambali/meal-planner-agents) · shipped v1.0.0
 
 I follow a meal plan I wrote myself. Writing the rules was quick; finding recipes that hit each meal's numbers, fit my kitchen and don't repeat was the slow part. Here you enter your plan's rules once, LangGraph agents write a week of recipes, my nutrition MCP server supplies every number, and plain Python checks each recipe and day, sending failures back for repair. Then it tracks what you actually eat against the plan.
 
@@ -63,7 +63,7 @@ Latest eval: Type accuracy · 100.0%.
 [Why I built it](https://github.com/Varun-Kambali/household-docs-vault/blob/main/docs/case-study.md) · [Eval results](https://github.com/Varun-Kambali/household-docs-vault/blob/main/evals/results/summary.md)
 <!-- sync:projects:end -->
 
-<sub>Updated <!-- sync:stamp:start -->2 Dec 2026<!-- sync:stamp:end --></sub>
+<sub>Updated <!-- sync:stamp:start -->22 Dec 2026<!-- sync:stamp:end --></sub>
 
 ## Arsenal
 
