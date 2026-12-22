@@ -6,13 +6,13 @@
   <a href="mailto:kambalivarun@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-12291F?style=for-the-badge"></a>
 </p>
 
-## Hi, I'm Varun
+## Hi, I’m Varun
 
-I like getting to the root of things. Give me a system that is misbehaving and I'll go looking for the bottleneck that is actually causing it, and for the pattern that isn't obvious at first glance but matters to the people who use it.
+I like getting to the root of things. Give me a system that is misbehaving and I’ll go looking for the bottleneck that is actually causing it, and for the pattern that isn’t obvious at first glance but matters to the people who use it.
 
-I'm a Senior AI Engineer at Searce in Bengaluru. For 3+ years I've built LLM systems that run in production on Google Cloud (retrieval, agents, search and evaluation) for enterprise clients in SaaS, legal and travel. More about me on my [portfolio](https://varun-kambali.github.io).
+I’m a Senior AI Engineer at Searce in Bengaluru. For 3+ years I’ve built LLM systems that run in production on Google Cloud (retrieval, agents, search and evaluation) for enterprise clients in SaaS, legal and travel. More about me on my [portfolio](https://varun-kambali.github.io).
 
-## What I've shipped at work
+## What I’ve shipped at work
 
 <table>
 <tr>
@@ -45,8 +45,8 @@ I'm a Senior AI Engineer at Searce in Bengaluru. For 3+ years I've built LLM sys
 </tr>
 </table>
 
-- **New-market onboarding from multi-day deployments to under a minute.** I designed a config-driven, partitioned BigQuery ingestion engine for the reporting agent's 20 markets, so adding one is a config change.
-- **The AI team's standard for choosing models.** My evaluation tool runs 5+ models in parallel on the same prompts, scores them with a Gemini Flash judge on 4 criteria, and adds latency and token cost (async Python, LiteLLM, Streamlit).
+- **New-market onboarding from multi-day deployments to under a minute.** I designed a config-driven, partitioned BigQuery ingestion engine for the reporting agent’s 20 markets, so adding one is a config change.
+- **The AI team’s standard for choosing models.** My evaluation tool runs 5+ models in parallel on the same prompts, scores them with a Gemini Flash judge on 4 criteria, and adds latency and token cost (async Python, LiteLLM, Streamlit).
 - **An MVP that became a production engagement.** I led discovery, design and delivery of a Gemini Enterprise MVP with a custom BigQuery natural-language analytics agent over 10 datasets (100+ tables).
 
 ## Open-source projects
@@ -60,7 +60,7 @@ I build these in my own time, and each one ships with its own evals.
 
 **479 of 553 recipes pass every check, against 46 of 553 when a single model call writes the whole week.** Evals gate CI, and the Langfuse traces mask every string except ids.
 
-I follow a meal plan I wrote myself. Writing the rules was quick; finding recipes that hit each meal's numbers, fit my kitchen and don't repeat was the slow part. Here you enter your plan's rules once, LangGraph agents write a week of recipes, my nutrition MCP server supplies every number, and plain Python checks each recipe and day, sending failures back for repair. Then it tracks what you actually eat against the plan.
+I follow a meal plan I wrote myself. Writing the rules was quick; finding recipes that hit each meal’s numbers, fit my kitchen and don’t repeat was the slow part. Here you enter your plan’s rules once, LangGraph agents write a week of recipes, my nutrition MCP server supplies every number, and plain Python checks each recipe and day, sending failures back for repair. Then it tracks what you actually eat against the plan.
 
 [Live demo](https://varun-kambali.github.io/meal-planner-agents/) · [Why I built it](https://github.com/Varun-Kambali/meal-planner-agents/blob/main/docs/case-study.md) · [Eval results](https://github.com/Varun-Kambali/meal-planner-agents/blob/main/evals/results/summary.md)
 
@@ -70,7 +70,7 @@ I follow a meal plan I wrote myself. Writing the rules was quick; finding recipe
 
 **On 187 synthetic test papers, 99.4% of the fields came out exactly right and none was filed wrong without a flag.**
 
-Bills, warranties and insurance policies end up scattered, renewals get missed, and people won't upload these papers to a cloud LLM. So I'm building Arca, which runs on my Mac. Local open-weight models read each paper from one inbox and file it under the right person, it reminds me before a renewal, and a question like "when does the vehicle policy expire?" gets the date, with the page and line it came from. It works from my phone too.
+Bills, warranties and insurance policies end up scattered, renewals get missed, and people won’t upload these papers to a cloud LLM. So I’m building Arca, which runs on my Mac. Local open-weight models read each paper from one inbox and file it under the right person, it reminds me before a renewal, and a question like “when does the vehicle policy expire?” gets the date, with the page and line it came from. It works from my phone too.
 
 [Why I built it](https://github.com/Varun-Kambali/household-docs-vault/blob/main/docs/case-study.md) · [Eval results](https://github.com/Varun-Kambali/household-docs-vault/blob/main/evals/results/summary.md)
 
@@ -78,7 +78,7 @@ Bills, warranties and insurance policies end up scattered, renewals get missed, 
 
 <img alt="A thali drawn in 107 dots, 41 dishes and 66 ingredients, beside the answer to one question: 2 rotis and a katori of rajma hold 14.3 g of protein." src="assets/thali.svg" width="100%">
 
-**From memory, Gemini was off by 16.0% on calories.** With the server's tools it used the computed totals on 26 of 26 questions. A CI gate checks 18 dishes against independent CoFID and USDA records, at 18.7% average calorie error.
+**From memory, Gemini was off by 16.0% on calories.** With the server’s tools it used the computed totals on 26 of 26 questions. A CI gate checks 18 dishes against independent CoFID and USDA records, at 18.7% average calorie error.
 
 When I asked AI assistants how much protein is in 2 rotis and a katori of rajma, I got a confident number with no source and no portion. So I built an open-source MCP server that any agent can call for sourced nutrition on 41 Indian dishes and 66 ingredients, in grams or household measures. Dish values are computed in code from USDA and CoFID ingredient data and recipes I wrote, so the model never does the arithmetic.
 
