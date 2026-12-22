@@ -1,40 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
-  <title id="title">Varun Kambali, AI Engineer in Bengaluru</title>
-  <desc id="desc">Production RAG, AI agents and LLM evaluation. A small map links skills to the resume lines behind them.</desc>
-  <style>
-    .name { font: 600 60px -apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -0.01em; fill: #F4F4F5; }
-    .role { font: 500 22px -apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #F4F4F5; }
-    .type { font: 400 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #A1A1AA; }
-    .skill { font: 400 16px -apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #F4F4F5; }
-    .id { font: 500 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F4F4F5; }
-    .links path { fill: none; stroke: #75757F; stroke-width: 1.2; stroke-linecap: round; }
-  </style>
-  <rect x="1" y="1" width="1198" height="268" rx="10" fill="#111113" stroke="#2E2E33"/>
-  <text x="52" y="104" class="name">Varun Kambali</text>
-  <text x="56" y="146" class="role">AI Engineer in Bengaluru</text>
-  <clipPath id="c0"><rect x="54" y="178" height="44" width="0"><animate attributeName="width" values="0;560;560;0;0" keyTimes="0;0.0650;0.1750;0.2000;1" dur="20s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
-  <text x="56" y="210" class="type" clip-path="url(#c0)">production RAG with citations</text>
-  <clipPath id="c1"><rect x="54" y="178" height="44" width="0"><animate attributeName="width" values="0;560;560;0;0" keyTimes="0;0.0650;0.1750;0.2000;1" dur="20s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
-  <text x="56" y="210" class="type" clip-path="url(#c1)">NL2SQL, 92% execution accuracy</text>
-  <clipPath id="c2"><rect x="54" y="178" height="44" width="0"><animate attributeName="width" values="0;560;560;0;0" keyTimes="0;0.0650;0.1750;0.2000;1" dur="20s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
-  <text x="56" y="210" class="type" clip-path="url(#c2)">hybrid search over 10M+ assets</text>
-  <clipPath id="c3"><rect x="54" y="178" height="44" width="0"><animate attributeName="width" values="0;560;560;0;0" keyTimes="0;0.0650;0.1750;0.2000;1" dur="20s" begin="12s" repeatCount="indefinite"/></rect></clipPath>
-  <text x="56" y="210" class="type" clip-path="url(#c3)">LLM-as-judge evaluation</text>
-  <clipPath id="c4"><rect x="54" y="178" height="44" width="0"><animate attributeName="width" values="0;560;560;0;0" keyTimes="0;0.0650;0.1750;0.2000;1" dur="20s" begin="16s" repeatCount="indefinite"/></rect></clipPath>
-  <text x="56" y="210" class="type" clip-path="url(#c4)">building in public: MCP, agents</text>
-  <g class="links">
-    <path d="M915 62 C 985 62, 985 72, 1052 72" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.25;0.85;1" dur="8s" begin="0.00s" repeatCount="indefinite"/></path>
-    <path d="M915 112 C 985 112, 985 132, 1052 132" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.25;0.85;1" dur="8s" begin="0.35s" repeatCount="indefinite"/></path>
-    <path d="M915 112 C 985 112, 985 192, 1052 192" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.25;0.85;1" dur="8s" begin="0.70s" repeatCount="indefinite"/></path>
-    <path d="M915 162 C 985 162, 985 132, 1052 132" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.25;0.85;1" dur="8s" begin="1.05s" repeatCount="indefinite"/></path>
-    <path d="M915 162 C 985 162, 985 192, 1052 192" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.25;0.85;1" dur="8s" begin="1.40s" repeatCount="indefinite"/></path>
-    <path d="M915 212 C 985 212, 985 72, 1052 72" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;0;0;1" keyTimes="0;0.25;0.85;1" dur="8s" begin="1.75s" repeatCount="indefinite"/></path>
-  </g>
-  <text x="905" y="67" class="skill" text-anchor="end">RAG</text>
-  <text x="905" y="117" class="skill" text-anchor="end">Agents</text>
-  <text x="905" y="167" class="skill" text-anchor="end">Evals</text>
-  <text x="905" y="217" class="skill" text-anchor="end">Search</text>
-  <g><rect x="1058" y="59" width="48" height="26" rx="3" fill="#5B4A10"/><text x="1082" y="77" class="id" text-anchor="middle">E3</text></g>
-  <g><rect x="1058" y="119" width="48" height="26" rx="3" fill="#5B4A10"/><text x="1082" y="137" class="id" text-anchor="middle">E1</text></g>
-  <g><rect x="1058" y="179" width="48" height="26" rx="3" fill="#5B4A10"/><text x="1082" y="197" class="id" text-anchor="middle">P1</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212" role="img" aria-label="Varun Kambali, AI Engineer in Bengaluru">
+<rect x="1" y="1" width="1198" height="210" rx="10" fill="#111113" stroke="#2E2E33"/>
+<g fill="#F4F4F5" font-family="-apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"><text x="56" y="110" font-size="72" font-weight="600" letter-spacing="-1">Varun Kambali</text>
+<text x="60" y="160" font-size="28" font-weight="500">AI Engineer in Bengaluru</text></g>
 </svg>
