@@ -1,4 +1,7 @@
-<a href="https://varun-kambali.github.io"><img alt="Varun Kambali, spelled out in yellow dots hidden among green ones" src="assets/name.svg" width="100%"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Varun Kambali, AI Engineer in Bengaluru" src="assets/header-light.svg" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://varun-kambali.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-12291F?style=for-the-badge"></a>
