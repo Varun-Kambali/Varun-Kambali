@@ -1,9 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Varun Kambali, AI Engineer in Bengaluru">
-<style>text{font-family:-apple-system,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#18181B}path{fill:none;stroke:#8B8B94;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1}@media (prefers-reduced-motion:no-preference){path{animation:l 11s ease-in-out 4}@keyframes l{0%,100%{stroke-dashoffset:0}4%{stroke-dashoffset:1}16%{stroke-dashoffset:0}}}</style>
-<rect x="1" y="1" width="1198" height="238" rx="10" fill="#FBFBFA" stroke="#E4E4E7"/>
-<text x="56" y="124" font-size="72" font-weight="600" letter-spacing="-1">Varun Kambali</text>
-<text x="60" y="174" font-size="28" font-weight="500">AI Engineer in Bengaluru</text>
-<path pathLength="1" style="animation-delay:0.40s" d="M924 51C1000 51 1000 66 1076 66"/><path pathLength="1" style="animation-delay:0.65s" d="M924 97C1000 97 1000 120 1076 120"/><path pathLength="1" style="animation-delay:0.90s" d="M924 97C1000 97 1000 174 1076 174"/><path pathLength="1" style="animation-delay:1.15s" d="M924 143C1000 143 1000 120 1076 120"/><path pathLength="1" style="animation-delay:1.40s" d="M924 143C1000 143 1000 174 1076 174"/><path pathLength="1" style="animation-delay:1.65s" d="M924 189C1000 189 1000 66 1076 66"/>
-<g fill="#3D7861"><circle cx="912" cy="51" r="10"/><circle cx="912" cy="97" r="10"/><circle cx="912" cy="143" r="10"/><circle cx="912" cy="189" r="10"/></g>
-<g fill="#FBD24E"><circle cx="1094" cy="66" r="16"/><circle cx="1094" cy="120" r="16"/><circle cx="1094" cy="174" r="16"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212" role="img" aria-label="Varun Kambali, AI Engineer in Bengaluru">
+<rect x="1" y="1" width="1198" height="210" rx="10" fill="#FBFBFA" stroke="#E4E4E7"/>
+<g fill="#18181B" font-family="-apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"><text x="56" y="110" font-size="72" font-weight="600" letter-spacing="-1">Varun Kambali</text>
+<text x="60" y="160" font-size="28" font-weight="500">AI Engineer in Bengaluru</text></g>
 </svg>
